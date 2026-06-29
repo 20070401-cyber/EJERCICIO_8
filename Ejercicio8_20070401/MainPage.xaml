@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ejercicio8_20070401.PaginaDosFlyout"
+             Title="Información Personal"
+             BackgroundColor="#F4F6F9">
+
+    <VerticalStackLayout Padding="30" 
+                         Spacing="15" 
+                         VerticalOptions="Center" 
+                         HorizontalOptions="FillAndExpand">
+
+        <Label Text="Mis Datos Personales"
+               FontSize="24"
+               FontAttributes="Bold"
+               TextColor="#2B3A42"
+               HorizontalOptions="Center"
+               Margin="0,0,0,20"/>
+
+        <Label Text="Nombre:" FontAttributes="Bold" TextColor="#555555" FontSize="14"/>
+        <Label Text="Marcela Mata" FontSize="18" TextColor="#111111" Margin="0,0,0,10"/>
+
+        <Label Text="Dirección:" FontAttributes="Bold" TextColor="#555555" FontSize="14"/>
+        <Label Text="Tu Dirección, El Salvador" FontSize="18" TextColor="#111111" Margin="0,0,0,10"/>
+
+        <Label Text="Teléfono:" FontAttributes="Bold" TextColor="#555555" FontSize="14"/>
+        <Label Text="+(503) 0000-0000" FontSize="18" TextColor="#111111" Margin="0,0,0,10"/>
+
+        <Label Text="Correo Electrónico:" FontAttributes="Bold" TextColor="#555555" FontSize="14"/>
+        <Label Text="escobarmarcela649@gmail.com" FontSize="18" TextColor="#111111"/>
+
+    </VerticalStackLayout>
+</ContentPage> 
+
+
+
